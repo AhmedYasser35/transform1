@@ -1,125 +1,40 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: linear-gradient(180deg, #090a0f 0%, #121829 50%, #1b263b 100%);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  padding: 20px;
-  box-sizing: border-box;
+.item{
+    width: 10%;
+    height: 400px;
+    background-color: tomato;
+    transition-property: all;
+    transition-duration: 1s;
+    /* transition-delay: 2s ; */
+    transition-timing-function: ease ;
+    
+    transform: skewY(30deg);
+}
+.item:hover{
+    
+    /* transform: translate(60px,100px); */
+    /* transform: rotate(180deg) ; */
+    /* transform: scaleX(2); */
+    transform: skewX(0);
 }
 
-.cards {
-  display: flex;
-  gap: 24px;
-  flex-wrap: wrap;
-  justify-content: center;
+
+
+.container{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+.layer{
+    position: absolute;
+    top: 0;
+    left: 40%;
+    z-index: 3;
+    width: 10%;
 }
 
-.card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  width: 320px;
-  padding: 20px;
-  background: #ffffff;
-  border-radius: 16px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-  /* Added transform to transition properties */
-  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease, background-color 0.3s ease;
-}
-
-.card:hover {
-  /* Elevates the card slightly on hover */
-  transform: translateY(-8px);
-  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5);
-}
-
-.image-wrapper {
-  position: relative;
-  width: 100%;
-  margin-bottom: 12px;
-  border-radius: 12px;
-  overflow: hidden;
-}
-
-img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  display: block;
-  /* Added transform transition for image scaling */
-  transition: transform 0.4s ease;
-}
-
-/* Subtle zoom effect on image when card is hovered */
-.card:hover img {
-  transform: scale(1.06);
-}
-
-.overlay {
-  position: absolute;
-  inset: 0;
-  transition: opacity 0.3s ease;
-}
-
-.card-one .overlay {
-  background: rgba(0, 0, 0, 0.5); 
-  opacity: 0;
-}
-
-.card-one:hover .overlay {
-  opacity: 0.6;
-}
-
-.card-two {
-  background-color: #090a0f;
-}
-
-.card-two:hover {
-  background-color: #ffffff;
-}
-
-.card-two:hover h3 {
-  color: rgb(45, 62, 80);
-}
-
-.card-two h3 {
-  color: #e2e8f0;
-}
-
-.card-two .overlay {
-  background: rgba(0, 0, 0, 0.7);
-  opacity: 1;
-}
-
-.card-two:hover .overlay {
-  opacity: 0;
-}
-
-h3 {
-  margin: 6px 0 8px;
-  color: #2d3e50;
-  transition: color 0.3s ease;
-}
-
-p {
-  margin: 0;
-  color: #5f6b7a;
-  line-height: 1.5;
-  transition: color 0.3s ease;
-}
-
-.card-one:hover {
-  background-color: #0b090e;
-}
-
-.card-one:hover h3 {
-  color: #e2e8f0;
-}
-
-.card-one:hover p {
-  color: #94a3b8;
+#div{
+    transform: skewX(30deg);
 }
